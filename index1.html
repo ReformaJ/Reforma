@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My WebPage</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<header>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#schoolwork">School Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <button id="darkToggle">🌙 Dark Mode</button>
+</header>
+
+<div class="section-div">
+    <section id="home">
+        <h1>Hello! I'm James Jestel M. Reforma</h1>
+        <div class="slide-in">Good to see you! 👋</div>
+        <div id="typing-text"></div>
+        <hr>
+        <div id="visitor-box">👁️ Visitors today: <span id="visitor-count">0</span></div>
+    </section>
+</div>
+
+<div class="section-div fade-section">
+    <section id="about">
+        <h1>About</h1>
+        <h2>Just do it!</h2>
+        <hr>
+        <p>Hello! Good Day, everyone! I am James Jestel Reforma.</p>
+        <p>📍 Place: Currently living in City of Bacoor, Cavite</p>
+        <p>🏫 School: SHS San Nicolas 3, City of Bacoor, Cavite</p>
+        <p>🎂 Birthday: October 25, 2009</p>
+    </section>
+</div>
+
+<div class="section-div fade-section">
+    <section id="schoolwork">
+        <h1>School Work</h1>
+        <hr>
+        <div class="gallery">
+            <img src="c:\Users\Client\Downloads\pts\8347b76a-596b-4189-831d-432b3cf34a9e.jfif" alt="Work 1">
+            <img src="c:\Users\Client\Downloads\pts\5f98ece9-1d5c-419c-9627-3a0926bccdc7.jfif" alt="Work 2">
+            <img src="c:\Users\Client\Downloads\pts\4d7083f2-a131-4604-b42b-fffe227bfac1.jfif" alt="Work 3">
+            <img src="c:\Users\Client\Downloads\pts\24a282ac-b450-44e2-9cc8-b29d48347ed0.jfif" alt="Work 4">
+            <img src="c:\Users\Client\Downloads\pts\bc8a9eac-337c-4ce5-9840-84c7dfb49e4e.jfif" alt="Work 5">
+            <img src="c:\Users\Client\Downloads\pts\59cfce22-dfe8-41da-9047-8f47c2975ae7.jfif" alt="Work 6">
+            <img src="c:\Users\Client\Downloads\pts\7b918229-cba5-43b5-ae30-e5d39fb3c3d7.jfif" alt="Work 7">
+            <img src="c:\Users\Client\Downloads\pts\16a65f5b-4078-40dc-a6dc-bc202f9ba94d.jfif" alt="Work 8">
+            <img src="c:\Users\Client\Downloads\pts\24a282ac-b450-44e2-9cc8-b29d48347ed0.jfif "alt="Work 9">
+            <img src="c:\Users\Client\Downloads\pts\30e0c5c1-f901-4c76-994c-d5201c0bb317.jfif "alt="Work 10">
+            <img src="c:\Users\Client\Downloads\pts\091c37ce-48cd-4b8b-b227-249ed9950dd1.jfif "alt="Work 11">
+            <img src="c:\Users\Client\Downloads\pts\004137c5-fcfd-4f63-9c70-eabc02ff509d.jfif "alt="Work 12">
+            <img src=" c:\Users\Client\Downloads\pts\b2c61899-a2ff-42f5-b6d0-4fa2e8c8fd23.jfif"alt="Work 13">
+            <img src="c:\Users\Client\Downloads\pts\c19c0090-e524-4fe0-b27c-8d82a963a5a6.jfif "alt="Work 14">
+            <img src="c:\Users\Client\Downloads\pts\f6de03cb-90cd-45fd-92a8-c3b97e9f5315.jfif "alt="Work 15">
+            <img src="c:\Users\Client\Downloads\pts\f71dcab9-924e-43d5-b03f-33ce8f5e9f4c.jfif "alt="Work 16">
+            <img src="c:\Users\Client\Downloads\pts\b3878bb5-a28e-4240-821e-9e016fad12eb.jfif "alt="Work 17">
+            <img src="c:\Users\Client\Downloads\pts\964185dd-9956-41ee-9fd0-d0f1f72ae4f9.jfif "alt="Work 18">
+            <img src="c:\Users\Client\Downloads\pts\ebeb98ba-1d31-4b01-b4d2-5c80bca93e25.jfif "alt="Work 19">
+            <img src="c:\Users\Client\Downloads\pts\fa9e2eeb-3484-42ae-b946-f17634acfdc5.jfif "alt="Work 20">
+        </div>
+    </section>
+</div>
+
+<div class="section-div fade-section">
+    <section id="contact">
+        <h1>Contact</h1>
+        <hr>
+        <p>📧 Email: <a href="mailto:reformajamesjestel@gmail.com">reformajamesjestel@gmail.com</a></p>
+        <p>👤 Facebook: James Jestel Reforma</p>
+        <form class="contact-form" id="contactForm">
+            <input type="text"  id="nameInput"  placeholder="Your Name" />
+            <input type="email" id="emailInput" placeholder="Your Email" />
+            <textarea           id="msgInput"   placeholder="Your Message"></textarea>
+            <button type="button" onclick="submitForm()">Send Message 🚀</button>
+            <p id="form-msg"></p>
+        </form>
+    </section>
+</div>
+
+<button id="backToTop" title="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
